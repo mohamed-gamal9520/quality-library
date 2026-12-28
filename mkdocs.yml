@@ -1,0 +1,91 @@
+site_name: Quality Library
+site_description: Free QA/QC references, checklists and lessons for civil engineers and anyone learning quality control.
+site_author: Mohamed Gamal
+site_url: https://mohamed-gamal9520.github.io/quality-library/
+repo_url: https://github.com/mohamed-gamal9520/quality-library
+repo_name: quality-library
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  icon:
+    logo: material/clipboard-check-outline
+
+plugins:
+  - search:
+      lang:
+        - en
+        - ar
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - assets/extra.css
+
+nav:
+  - Home: index.md
+  - Earthworks and pipeline trench:
+      - Overview: earthworks/index.md
+      - 1. Trench excavation: earthworks/trench-excavation.md
+      - 2. Bedding and padding: earthworks/bedding-padding.md
+      - 3. Backfilling and compaction: earthworks/backfill-compaction.md
+      - 4. Sabkha areas: earthworks/sabkha.md
+      - 5. Survey and top of pipe: earthworks/survey-top-of-pipe.md
+  - Concrete:
+      - Overview: concrete/index.md
+      - 1. Materials and mix approval: concrete/materials-mix.md
+      - 2. Pre-pour inspection: concrete/pre-pour.md
+      - 3. Delivery and placing: concrete/delivery-placing.md
+      - 4. Curing and hot weather: concrete/curing-hot-weather.md
+      - 5. Testing and acceptance: concrete/testing-acceptance.md
+      - 6. Defects and repair: concrete/defects.md
+  - Checklists:
+      - Earthworks checklists: checklists/earthworks.md
+      - Concrete checklists: checklists/concrete.md
+  - Tests:
+      - Earthworks test table: tests/test-frequency.md
+      - Concrete test table: tests/concrete-tests.md
+  - Documents:
+      - How to prepare an RFI: documents/rfi-guide.md
+  - Quizzes:
+      - Earthworks quiz: quizzes/earthworks-quiz.md
+      - Concrete quiz: quizzes/concrete-quiz.md
+  - Glossary: glossary.md
+  - About: about.md
