@@ -29,6 +29,7 @@ Owner: Mohamed Gamal, civil QC engineer.
 |---|---|
 | 2026-12-28 | Pilot built: earthworks and pipeline trench (5 lessons), checklists, test table, RFI guide, quiz, glossary. Waiting for Mohamed's review. |
 | 2026-12-28 | Concrete added: 6 lessons, checklists, test table, quiz, glossary terms. Waiting for Mohamed's review. |
+| 2026-12-28 | Published structure only (titles, no lesson content) to github.com/mohamed-gamal9520/quality-library, at Mohamed's request. Full content kept offline in `D:\Quality Library - full content backup`. |
 
 ## Next topics
 
